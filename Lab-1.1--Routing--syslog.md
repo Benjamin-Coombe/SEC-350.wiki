@@ -1,0 +1,6 @@
+1. First download and install rsyslog on desired systems by running the command `sudo yum install rsyslog`
+2. Next run the following command on the systems you installed rsyslog on `firewall-cmd --zone=public --add-port=514/tcp --permanent` run the command again but change tcp to udp
+3. Next go to _/etc/rsyslog.conf_ on your log server and modify the file by uncommenting the lines that are near the top that have the text 514 and udp and tcp
+4. At this point for confirmation that everything is running smoothly run the command `netstat -tupan | grep 514` this command is to see what ports are being "listened" to
+5.No move on to your web server and create a file _/etc/rsyslog.d/***.conf_ in our case it was sec350 in this file write the line `user.notice @*.*.*.*` the stars being your log servers IP address in this case 172.16.50.5 you may need to use sudo before running the command to write to the file as the directory might have special permissions. 
+6. For final testing purposes on your log server use the command `tail -f /var/log/messages` one your web server use the commands `sudo systemctl restart rsyslog` followed by `logger -t test testfromyourwebserver` if on your log server you see the text testfromyourwebserver then your web and log server are connected.

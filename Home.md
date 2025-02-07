@@ -5,3 +5,10 @@
 [[Lab 1.1- Routing- syslog]]
 
 ***
+### Week Two
+
+[[Lab 2.1 - Standardizing Timezone]]
+
+[[ Lab 2.2 - Syslog Organization on log01 ]]
+
+***

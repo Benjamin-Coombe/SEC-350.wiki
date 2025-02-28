@@ -1,0 +1,2 @@
+#### Issues encountered 
+At the beginning of this lab you have to make sure things can connect to Wazuh, this is something that I was not able to do for quite some time due to an unknow issue. To remedy this I attempted to restart the manager which did not work. To correctly remedy this issue you have to run the commands `sudo systemctl start wazuh-dashboard` and `sudo systemctl start wazuh-indexer`

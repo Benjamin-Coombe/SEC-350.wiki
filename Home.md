@@ -18,3 +18,9 @@
 [[ Lab 3.1 Segmentation]]
 
 [[ Lab 3.2 - Wazuh]]
+
+### Week Four
+
+[[ Lab 4.1 Network Firewalls ]]
+
+[[ Lab 4.1 Network Firewalls ]]

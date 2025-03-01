@@ -23,4 +23,4 @@
 
 [[ Lab 4.1 Network Firewalls ]]
 
-[[ Lab 4.1 Network Firewalls ]]
+[[ Lab 4 TTPs]]

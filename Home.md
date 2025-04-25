@@ -36,4 +36,4 @@ Week 5 was the Wazuh WAF, it did not require a tech journal I may go back and ma
 
 
 
-[[ Lab 6.1 Wazuh for windows]]
+[[ Lab 10 Wazuh for windows]]

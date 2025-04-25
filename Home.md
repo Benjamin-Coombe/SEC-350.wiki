@@ -33,3 +33,7 @@ Week 5 was the Wazuh WAF, it did not require a tech journal I may go back and ma
 ### Week 6
 
 [[ Lab 6.1 Port forwarding]]
+
+
+
+[[ Lab 6.1 Wazuh for windows]]
